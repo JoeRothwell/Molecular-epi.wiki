@@ -7,4 +7,4 @@ This repository stores all code and analysis pertaining to the molecular epidemi
 3. Colorectal cancer and type 2 diabetes in the UK Biobank cohort
 4. A metabolomics study on liver cancer and coffee drinking in the ATBC study
 
-See individual wikis for further details!
+See individual project pages for further details!
