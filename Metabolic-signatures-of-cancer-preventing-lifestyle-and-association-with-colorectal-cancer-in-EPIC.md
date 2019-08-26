@@ -2,6 +2,8 @@ The aim of this study was to determine a metabolic signature of cancer-preventin
 
 The two metabolomics colorectal cancer case-control studies are first prepared, along with the EPIC controls dataset (various cancers) in `CRC_data_prep.R` to subset observations and add necessary co-variates. Common metabolites between datasets are also subset for subsequent PLS analysis.
 
+# Description of R scripts
+
 `Metabolic_signatures.R`: A first set of functions adjusts each metabolite concentration for confounders using the residuals method, then finds endogenous (Biocrates) and fatty acids signatures of WCRF score using a PLS model and stores these as objects to subsequently use for association with CRC risk. This is done either with `pls` or `caret` packages. A plot is output showing the choice of number of components in PLS.
 
 A second set of functions plots the metabolic signature as a scatter plot, or generates tables of coefficients for the manuscript.
@@ -14,7 +16,7 @@ A second set of functions plots the metabolic signature as a scatter plot, or ge
 
 `Biocrates_cmpd_metadata.R`: Extracts coded compound names and full compound names from a Stata .dta file and places them in a data frame.
 
-_Not used in manuscript_
+# Not used in manuscript
 
 `Biocrates_controls_data_prep.R`: Plots PCAs of EPIC controls data with adjustment for confounders using the residuals method. 
 
