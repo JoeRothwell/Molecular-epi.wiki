@@ -2,7 +2,11 @@ The aim of this study was to determine a metabolic signature of cancer-preventin
 
 The two metabolomics colorectal cancer case-control studies are first prepared, along with the EPIC controls dataset (various cancers) in `CRC_data_prep.R` to subset observations and add necessary co-variates. Common metabolites between datasets are also subset for subsequent PLS analysis.
 
-`Metabolic_signatures.R`: Finds endogenous (Biocrates) and fatty acids signatures of WCRF score using a PLS model and stores these as objects to subsequently use for association with CRC risk. This is done either with `pls` or `caret` packages. Signatures are also visualised.
+`Metabolic_signatures.R`: A first set of functions adjusts each metabolite concentration for confounders using the residuals method, then finds endogenous (Biocrates) and fatty acids signatures of WCRF score using a PLS model and stores these as objects to subsequently use for association with CRC risk. This is done either with `pls` or `caret` packages. A plot is output showing the choice of number of components in PLS.
+
+A second set of functions plots the metabolic signature as a scatter plot, or generates tables of coefficients for the manuscript.
+
+`Metabolic_signature_WCRF.R` predicts WCRF scores from metabolite signatures and binds them to datasets for each individual. Four models are then run for predicted and questionnaire-assessed scores: large Biocrates, large Biocrates (fasting), small Biocrates and fatty acids. These are summarised by forest plot. Finally, large and small biocrates studies are meta-analysed and plotted.
 
 `CRC_models_calc_score.R` depends on the latter two scripts and calculates associations between CRC, WCRF score and metabolic signatures of score. Also meta-analyses studies and generates forest plots of the data with `metafor`.
 
