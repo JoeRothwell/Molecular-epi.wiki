@@ -1,0 +1,3 @@
+The aim of the study was to search for associations between plasma metabolite profiles and breast cancer risk in 1590 subjects from the E3N nested case-control study using 1H Nuclear Magnetic Resonance (NMR) untargeted metabolomics.
+
+Such an analysis allows the elucidation of metabolic profiles that are potentially predictive of disease onset. Biomarkers and molecular signatures of carcinogenesis will help untangle the complex web of risk factors and build foundations for more effective disease prevention strategies.
